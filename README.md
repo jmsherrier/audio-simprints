@@ -21,7 +21,7 @@ The third member of a family with
 <a id="status"></a>**Status:** proof of concept, recipe `audio-simprints/0.2`.
 Treat codes as test data. The settings are fitted on the tuning split; on the test
 split they still give a few false matches among netlabel (electronic) tracks (see
-[Results](#results-test-split)). The corpus is partial.
+[Results](#results-test-split)).
 
 ## Design credit
 
@@ -133,75 +133,79 @@ printed by `audio-simprints test --split test`. The settings were chosen by
 was not used to choose anything. The Phase 2 baseline (recipe 0.1: 10 s windows,
 tolerance 20, M 3) is in the same file at commit `6633188`.
 
-The corpus is incomplete. upload.wikimedia.org has throttled this machine since 16 November,
-so 52 Commons recordings of the test split (its 12 orchestral and chamber originals
-and 40 unrelated recordings) are not in this run; the report lists them. What ran:
-30 originals (4 classical piano, 10 LibriVox chapters, 10 netlabel tracks, 6 NASA
-and JPL episodes), 60 unrelated recordings, 20 look-alikes and 12 episodes of a
-series (3 of them the series' reference), 20.93 h. Each original gets every
-manipulation twice, at random places (60 queries per row). Found means the right
+The corpus is complete: 42 originals (12 orchestral, chamber and piano works and 4
+piano pieces from Wikimedia Commons, 10 LibriVox chapters, 10 netlabel tracks, 6 NASA
+and JPL episodes), 100 unrelated recordings, 20 look-alikes and 12 episodes of a
+series (3 of them the series' reference), 25.07 h. Each original gets every
+manipulation twice, at random places (84 queries per row). Found means the right
 recording, with a fitted offset within 2 s of the truth (for re-edits, of one part).
+The baseline 0.1 column ran on 30 of these originals, before the Commons files
+could be downloaded.
 
-| manipulation (30 s unless named) | found | found, step 0.5 s | found, 4 speed passes | baseline 0.1 | median bits at the true place |
+| manipulation (30 s unless named) | found | found, step 0.5 s | found, 4 speed passes | baseline 0.1 (30 originals) | median bits at the true place |
 | --- | --- | --- | --- | --- | --- |
-| excerpt 5 s | 0% (0/60) | 0% (0/60) | 0% (0/60) | 0% | – |
-| excerpt 10 s | 0% (0/60) | 0% (0/60) | 0% (0/60) | 0% | 4 |
-| excerpt 30 s | 100% (60/60) | 100% (60/60) | 100% (60/60) | 100% | 5 |
-| excerpt 60 s | 100% (60/60) | 100% (60/60) | 100% (60/60) | 100% | 6 |
-| MP3 128k | 98% (59/60) | 98% (59/60) | 98% (59/60) | 98% | 5 |
-| MP3 64k | 100% (60/60) | 100% (60/60) | 100% (60/60) | 100% | 5 |
-| AAC 128k | 98% (59/60) | 98% (59/60) | 98% (59/60) | 98% | 5 |
-| Opus 32k | 98% (59/60) | 98% (59/60) | 98% (59/60) | 98% | 6 |
-| resample via 22.05 kHz | 100% (60/60) | 100% (60/60) | 100% (60/60) | 100% | 5 |
-| mono | 98% (59/60) | 98% (59/60) | 98% (59/60) | 98% | 4 |
-| volume +6 dB | 100% (60/60) | 100% (60/60) | 100% (60/60) | 100% | 5 |
-| volume −6 dB | 100% (60/60) | 100% (60/60) | 100% (60/60) | 100% | 5 |
-| phone band (300–3400 Hz, 8 kHz) | 70% (42/60) | 65% (39/60) | 70% (42/60) | 30% | 23 |
-| noise, SNR 20 dB | 98% (59/60) | 98% (59/60) | 98% (59/60) | 98% | 5 |
-| noise, SNR 10 dB | 100% (60/60) | 100% (60/60) | 98% (59/60) | 98% | 5 |
-| speed +2% (pitch moves) | 78% (47/60) | 72% (43/60) | 98% (59/60) | 10% | 26 |
-| speed −2% | 77% (46/60) | 68% (41/60) | 100% (60/60) | 10% | 26 |
-| speed +5% | 1.7% (1/60) | 0% (0/60) | 87% (52/60) | 0% | 42 |
-| speed −5% | 1.7% (1/60) | 1.7% (1/60) | 80% (48/60) | 0% | 42 |
-| tempo +5% (pitch kept) | 100% (60/60) | 100% (60/60) | 100% (60/60) | 97% | 14 |
-| tempo −5% | 100% (60/60) | 100% (60/60) | 100% (60/60) | 93% | 15 |
-| under speech, −6 dB | 1.7% (1/60) | 1.7% (1/60) | 1.7% (1/60) | 0% | 46 |
-| under speech, −12 dB | 0% (0/60) | 0% (0/60) | 0% (0/60) | 0% | 52 |
-| under music, −6 dB | 1.7% (1/60) | 1.7% (1/60) | 1.7% (1/60) | 0% | 51 |
-| under music, −12 dB | 0% (0/60) | 0% (0/60) | 0% (0/60) | 0% | 59 |
-| re-edit (3 × 20 s, reordered) | 87% (52/60) | 83% (50/60) | 97% (58/60) | 92% | 5 |
-| soundtrack of an H.264/AAC video | 100% (60/60) | 100% (60/60) | 100% (60/60) | 100% | 5 |
+| excerpt 5 s | 0% (0/84) | 0% (0/84) | 0% (0/84) | 0% | – |
+| excerpt 10 s | 0% (0/84) | 0% (0/84) | 0% (0/84) | 0% | 5 |
+| excerpt 30 s | 99% (83/84) | 99% (83/84) | 99% (83/84) | 100% | 5 |
+| excerpt 60 s | 99% (83/84) | 99% (83/84) | 99% (83/84) | 100% | 4 |
+| MP3 128k | 99% (83/84) | 99% (83/84) | 99% (83/84) | 98% | 5 |
+| MP3 64k | 99% (83/84) | 99% (83/84) | 99% (83/84) | 100% | 5 |
+| AAC 128k | 100% (84/84) | 100% (84/84) | 100% (84/84) | 98% | 5 |
+| Opus 32k | 100% (84/84) | 100% (84/84) | 100% (84/84) | 98% | 6 |
+| resample via 22.05 kHz | 100% (84/84) | 100% (84/84) | 100% (84/84) | 100% | 4 |
+| mono | 100% (84/84) | 100% (84/84) | 100% (84/84) | 98% | 4 |
+| volume +6 dB | 99% (83/84) | 99% (83/84) | 99% (83/84) | 100% | 5 |
+| volume −6 dB | 100% (84/84) | 100% (84/84) | 100% (84/84) | 100% | 4 |
+| phone band (300–3400 Hz, 8 kHz) | 77% (65/84) | 74% (62/84) | 77% (65/84) | 30% | 22 |
+| noise, SNR 20 dB | 99% (83/84) | 99% (83/84) | 99% (83/84) | 98% | 5 |
+| noise, SNR 10 dB | 100% (84/84) | 100% (84/84) | 100% (84/84) | 98% | 5 |
+| speed +2% (pitch moves) | 73% (61/84) | 68% (57/84) | 98% (82/84) | 10% | 25 |
+| speed −2% | 58% (49/84) | 51% (43/84) | 100% (84/84) | 10% | 29 |
+| speed +5% | 8.3% (7/84) | 4.8% (4/84) | 88% (74/84) | 0% | 40 |
+| speed −5% | 4.8% (4/84) | 2.4% (2/84) | 71% (60/84) | 0% | 42 |
+| tempo +5% (pitch kept) | 99% (83/84) | 99% (83/84) | 99% (83/84) | 97% | 14 |
+| tempo −5% | 100% (84/84) | 100% (84/84) | 100% (84/84) | 93% | 14 |
+| under speech, −6 dB | 0% (0/84) | 0% (0/84) | 0% (0/84) | 0% | 46 |
+| under speech, −12 dB | 0% (0/84) | 0% (0/84) | 0% (0/84) | 0% | 50 |
+| under music, −6 dB | 1.2% (1/84) | 1.2% (1/84) | 1.2% (1/84) | 0% | 48 |
+| under music, −12 dB | 0% (0/84) | 0% (0/84) | 0% (0/84) | 0% | 57 |
+| re-edit (3 × 20 s, reordered) | 90% (76/84) | 90% (76/84) | 95% (80/84) | 92% | 4 |
+| soundtrack of an H.264/AAC video | 99% (83/84) | 99% (83/84) | 99% (83/84) | 100% | 5 |
 
 Bits: the median Hamming distance (of 128) between a stored window and the clip's
 window at its true place; the tolerance is 32, and 64 is chance. Found clips gave
-the right relationship (`contained_in`; `overlapping` for re-edits) in 93–100% of
-cases, except the single clips found at speed −5% and under speech at −6 dB. With
-the `segments` option, 39 of 60 re-edits had all three parts found, 8 two, 6 one
-and 7 none.
+the right relationship (`contained_in`; `overlapping` for re-edits) in 91–100% of
+cases. The exceptions are speed +5% (4 of 7), speed −5% (1 of 4) and the single
+clip found under music. With the `segments` option, 63 of 84 re-edits had all
+three parts found, 6 two, 7 one and 8 none.
 
 **False matches** (two 30 s excerpts per recording; pairs are whole recordings
 against originals):
 
 | run | unrelated: excerpts | unrelated: pairs | originals: pairs with another original | look-alike: excerpts | look-alike: pairs | series: excerpts matching their series | hits on unrelated recordings, all queries |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| fitted | 2.5% (3/120) | 0.2% (4/1800) | 0.2% (2/870) | 2.5% (1/40) | 5.0% (1/20) | 0% (0/18) | 11 |
-| step 0.5 s | 3.3% (4/120) | 0.2% (4/1800) | 0.1% (1/870) | 0% (0/40) | 0% (0/20) | 0% (0/18) | 9 |
-| 4 speed passes | 3.3% (4/120) | 0.3% (6/1800) | 0.2% (2/870) | 2.5% (1/40) | 5.0% (1/20) | 0% (0/18) | 19 |
+| fitted | 1.0% (2/200) | 0.1% (4/4200) | 0.1% (2/1722) | 7.5% (3/40) | 5.0% (1/20) | 0% (0/18) | 11 |
+| step 0.5 s | 1.0% (2/200) | 0.1% (4/4200) | 0.1% (1/1722) | 5.0% (2/40) | 0% (0/20) | 0% (0/18) | 8 |
+| 4 speed passes | 2.5% (5/200) | 0.2% (7/4200) | 0.1% (2/1722) | 7.5% (3/40) | 5.0% (1/20) | 0% (0/18) | 27 |
 
-Baseline 0.1: 0 of 120 unrelated excerpts and 5 of 1800 unrelated pairs. On the
-tuning split, which now has 6 netlabel originals and 20 unrelated netlabel tracks,
-the fitted settings gave no false match. On the test split every false match in the
-fitted run is netlabel music against one of two netlabel originals (6–18 windows),
-including those two against each other. The look-alike that matches is another
-recording of Für Elise. Shared series intros never matched, with or without stop
-codes, so stop codes changed nothing here.
+Baseline 0.1, on 30 originals: 0 of 120 unrelated excerpts and 5 of 1800 unrelated
+pairs. On the tuning split, which has 6 netlabel originals and 20 unrelated
+netlabel tracks, the fitted settings gave no false match. On the test split every
+false match in the fitted run is netlabel music against one of two netlabel
+originals (6–18 windows), including those two against each other. The look-alikes
+that match are other recordings of the Moonlight Sonata, The Entertainer and Für
+Elise. Shared series intros never matched, with or without stop codes, so stop
+codes changed nothing here.
 
 **Cost.** 23.56 codes per minute of audio: 377 bytes per minute as raw 128-bit
-codes, 1518 as JSON (0.1: 188 and 764). One process makes creator codes at 0.044 s
-per minute of audio and verifier codes at 0.115 s per 30 s clip, decode and fpcalc
-included. Matching against the 30 originals takes a median 30.9 ms per query at
-step 0.124 s, 6.9 ms at 0.5 s and 122.1 ms with 4 speed passes (each pass is also
-another fpcalc run).
+codes, 1519 as JSON (0.1: 188 and 764). One process makes creator codes at 0.079 s
+per minute of audio and verifier codes at 0.146 s per 30 s clip, decode and fpcalc
+included. Matching against the 42 originals takes a median 96.0 ms per query at
+step 0.124 s, 21.3 ms at 0.5 s and 348.8 ms with 4 speed passes (each pass is also
+another fpcalc run). These times are about three times those of the run on 30
+originals at v0.1.0 (30.9, 6.9 and 122.1 ms), more than the larger index explains.
+The cause was not checked, and the computer may have been busy, so treat them as
+rough.
 
 ## Stems (Phase 4, optional)
 
@@ -272,17 +276,16 @@ was throttling.
   netlabel music in the tuning split. Repetitive electronic music shares long
   stretches of near-identical codes.
 - Excerpts of 10 s or less are not found. A 10 s clip holds at most three whole 5 s
-  windows and M is 6, although its codes are close (4 bits). 5 s clips hold none.
-- Re-edits of 20 s parts are found 87% of the time; each part holds barely M
+  windows and M is 6, although its codes are close (5 bits). 5 s clips hold none.
+- Re-edits of 20 s parts are found 90% of the time; each part holds barely M
   windows.
 - Speed changes of 5% that move the pitch are found only with speed passes, which
   cost about 5× the verifier time and add false matches.
 - A recording mixed under speech or music, even 6 dB down, is not found: the
-  foreground decides the codes (46–59 bits apart).
-- Phone-band audio is found seven times in ten.
+  foreground decides the codes (46–57 bits apart).
+- Phone-band audio is found about three times in four (77%).
 - Storage is twice that of 0.1, because windows are half as long.
-- The test corpus is missing its orchestral and chamber music, and has only 30
-  originals.
+- The test corpus has only 42 originals.
 - Stems (Phase 4) are a research test, not a feature:
   - All 20 stem songs come from one producer, mostly electronic pop, so variety
     is low.

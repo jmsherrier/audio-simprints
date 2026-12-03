@@ -1,5 +1,18 @@
 # Changelog
 
+## Unreleased
+
+- The 73 Wikimedia Commons files that were throttled are downloaded, so both
+  splits are complete. The test split has 42 originals and 174 recordings
+  (25.07 h), up from 30 and 122 (20.93 h). Settings are unchanged; they were
+  fitted on the tuning split before its 21 missing files arrived.
+- Test split, re-run on the full corpus, against the 30-original run:
+  - phone band 70% → 77%;
+  - speed +2% 78% → 73%, speed −2% 77% → 58%;
+  - re-edits 87% → 90%.
+  Unrelated: 2 of 200 excerpts and 4 of 4200 pairs matched, still all among
+  netlabel tracks.
+
 ## 0.1.0 (2026-11-19)
 
 ### Stems test (Phase 4, optional)
