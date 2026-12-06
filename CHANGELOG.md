@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (2026-12-06)
 
 - The 73 Wikimedia Commons files that were throttled are downloaded, so both
   splits are complete. The test split has 42 originals and 174 recordings

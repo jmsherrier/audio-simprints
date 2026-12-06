@@ -202,7 +202,7 @@ per minute of audio and verifier codes at 0.216 s per 30 s clip, decode and fpca
 included. Matching against the 42 originals takes a median 149.5 ms per query at
 step 0.124 s, 45.2 ms at 0.5 s and 386.8 ms with 4 speed passes (each pass is also
 another fpcalc run). These times are three to seven times those of the run on 30
-originals at v0.1.0 (30.9, 6.9 and 122.1 ms), more than the larger index explains.
+originals at commit a65b8a0 (30.9, 6.9 and 122.1 ms), more than the larger index explains.
 The cause was not checked, and the computer may have been busy, so treat them as
 rough.
 
