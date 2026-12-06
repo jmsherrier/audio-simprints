@@ -4,14 +4,25 @@
 
 - The 73 Wikimedia Commons files that were throttled are downloaded, so both
   splits are complete. The test split has 42 originals and 174 recordings
-  (25.07 h), up from 30 and 122 (20.93 h). Settings are unchanged; they were
+  (25.07 h), up from 30 and 122 (20.93 h). The settings had been
   fitted on the tuning split before its 21 missing files arrived.
-- Test split, re-run on the full corpus, against the 30-original run:
+- Test split, re-run on the full corpus with M 6 (report at fd2d2d9), against the
+  30-original run:
   - phone band 70% → 77%;
   - speed +2% 78% → 73%, speed −2% 77% → 58%;
   - re-edits 87% → 90%.
-  Unrelated: 2 of 200 excerpts and 4 of 4200 pairs matched, still all among
-  netlabel tracks.
+  Unrelated: 2 of 200 excerpts and 4 of 4200 pairs matched, all among netlabel
+  tracks.
+- Re-fitted on the complete tuning split (`audio-simprints tune`): M 7 (was 6);
+  every other setting is unchanged. Tolerance 32 at M 6 now gives one false
+  match there.
+- Test split with M 7, on 42 originals:
+  - phone band 75%; speed +2% 71%, speed −2% 55%;
+  - re-edits 89%, but only 25 of 84 with all three parts found (63 at M 6).
+  - Unrelated: 2 of 200 excerpts and 2 of 4200 pairs matched. False matches over
+    all queries fell from 11 to 6, all still among netlabel tracks.
+- Stems report re-run with M 7: B finds 22% of stems mixed at 0 dB with 30%
+  false matches; C finds 13% with 4.2%.
 
 ## 0.1.0 (2026-11-19)
 

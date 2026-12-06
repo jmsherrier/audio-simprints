@@ -121,7 +121,7 @@ Settings and defaults, fitted on the tuning split
 ([`tune-tuning/summary.md`](tests/corpus/tune-tuning/summary.md)): creator
 `window=5`, `hop=2.5`; verifier `step=0.124` (one sub-fingerprint; `0.5` costs a
 quarter of the windows and match time); match `tolerance=32` bits of 128,
-`min_windows=6` (M), `min_density=0.75`, `max_speed=0.05` (slopes tried),
+`min_windows=7` (M), `min_density=0.75`, `max_speed=0.05` (slopes tried),
 `segments=1`, `stop_owners=0`. [RECIPE.md](RECIPE.md) specifies every step.
 
 ## Results (test split)
@@ -156,53 +156,52 @@ could be downloaded.
 | mono | 100% (84/84) | 100% (84/84) | 100% (84/84) | 98% | 4 |
 | volume +6 dB | 99% (83/84) | 99% (83/84) | 99% (83/84) | 100% | 5 |
 | volume −6 dB | 100% (84/84) | 100% (84/84) | 100% (84/84) | 100% | 4 |
-| phone band (300–3400 Hz, 8 kHz) | 77% (65/84) | 74% (62/84) | 77% (65/84) | 30% | 22 |
+| phone band (300–3400 Hz, 8 kHz) | 75% (63/84) | 73% (61/84) | 75% (63/84) | 30% | 22 |
 | noise, SNR 20 dB | 99% (83/84) | 99% (83/84) | 99% (83/84) | 98% | 5 |
 | noise, SNR 10 dB | 100% (84/84) | 100% (84/84) | 100% (84/84) | 98% | 5 |
-| speed +2% (pitch moves) | 73% (61/84) | 68% (57/84) | 98% (82/84) | 10% | 25 |
-| speed −2% | 58% (49/84) | 51% (43/84) | 100% (84/84) | 10% | 29 |
-| speed +5% | 8.3% (7/84) | 4.8% (4/84) | 88% (74/84) | 0% | 40 |
-| speed −5% | 4.8% (4/84) | 2.4% (2/84) | 71% (60/84) | 0% | 42 |
+| speed +2% (pitch moves) | 71% (60/84) | 63% (53/84) | 98% (82/84) | 10% | 25 |
+| speed −2% | 55% (46/84) | 49% (41/84) | 100% (84/84) | 10% | 29 |
+| speed +5% | 8.3% (7/84) | 3.6% (3/84) | 88% (74/84) | 0% | 40 |
+| speed −5% | 1.2% (1/84) | 0% (0/84) | 67% (56/84) | 0% | 42 |
 | tempo +5% (pitch kept) | 99% (83/84) | 99% (83/84) | 99% (83/84) | 97% | 14 |
 | tempo −5% | 100% (84/84) | 100% (84/84) | 100% (84/84) | 93% | 14 |
 | under speech, −6 dB | 0% (0/84) | 0% (0/84) | 0% (0/84) | 0% | 46 |
 | under speech, −12 dB | 0% (0/84) | 0% (0/84) | 0% (0/84) | 0% | 50 |
-| under music, −6 dB | 1.2% (1/84) | 1.2% (1/84) | 1.2% (1/84) | 0% | 48 |
+| under music, −6 dB | 0% (0/84) | 0% (0/84) | 0% (0/84) | 0% | 48 |
 | under music, −12 dB | 0% (0/84) | 0% (0/84) | 0% (0/84) | 0% | 57 |
-| re-edit (3 × 20 s, reordered) | 90% (76/84) | 90% (76/84) | 95% (80/84) | 92% | 4 |
+| re-edit (3 × 20 s, reordered) | 89% (75/84) | 85% (71/84) | 94% (79/84) | 92% | 4 |
 | soundtrack of an H.264/AAC video | 99% (83/84) | 99% (83/84) | 99% (83/84) | 100% | 5 |
 
 Bits: the median Hamming distance (of 128) between a stored window and the clip's
 window at its true place; the tolerance is 32, and 64 is chance. Found clips gave
-the right relationship (`contained_in`; `overlapping` for re-edits) in 91–100% of
-cases. The exceptions are speed +5% (4 of 7), speed −5% (1 of 4) and the single
-clip found under music. With the `segments` option, 63 of 84 re-edits had all
-three parts found, 6 two, 7 one and 8 none.
+the right relationship (`contained_in`; `overlapping` for re-edits) in 94–100% of
+cases, except speed +5% (4 of 7). With the `segments` option, 25 of 84 re-edits had
+all three parts found, 26 two, 24 one and 9 none: a 20 s part holds barely M
+windows.
 
 **False matches** (two 30 s excerpts per recording; pairs are whole recordings
 against originals):
 
 | run | unrelated: excerpts | unrelated: pairs | originals: pairs with another original | look-alike: excerpts | look-alike: pairs | series: excerpts matching their series | hits on unrelated recordings, all queries |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| fitted | 1.0% (2/200) | 0.1% (4/4200) | 0.1% (2/1722) | 7.5% (3/40) | 5.0% (1/20) | 0% (0/18) | 11 |
-| step 0.5 s | 1.0% (2/200) | 0.1% (4/4200) | 0.1% (1/1722) | 5.0% (2/40) | 0% (0/20) | 0% (0/18) | 8 |
-| 4 speed passes | 2.5% (5/200) | 0.2% (7/4200) | 0.1% (2/1722) | 7.5% (3/40) | 5.0% (1/20) | 0% (0/18) | 27 |
+| fitted | 1.0% (2/200) | 0.0% (2/4200) | 0.1% (2/1722) | 5.0% (2/40) | 5.0% (1/20) | 0% (0/18) | 6 |
+| step 0.5 s | 1.0% (2/200) | 0.0% (2/4200) | 0.1% (1/1722) | 5.0% (2/40) | 0% (0/20) | 0% (0/18) | 5 |
+| 4 speed passes | 2.0% (4/200) | 0.1% (5/4200) | 0.1% (2/1722) | 5.0% (2/40) | 5.0% (1/20) | 0% (0/18) | 12 |
 
 Baseline 0.1, on 30 originals: 0 of 120 unrelated excerpts and 5 of 1800 unrelated
 pairs. On the tuning split, which has 6 netlabel originals and 20 unrelated
 netlabel tracks, the fitted settings gave no false match. On the test split every
 false match in the fitted run is netlabel music against one of two netlabel
-originals (6–18 windows), including those two against each other. The look-alikes
-that match are other recordings of the Moonlight Sonata, The Entertainer and Für
-Elise. Shared series intros never matched, with or without stop codes, so stop
+originals (7–18 windows), including those two against each other. The look-alikes
+that match are other recordings of the Moonlight Sonata and Für Elise. Shared series intros never matched, with or without stop codes, so stop
 codes changed nothing here.
 
 **Cost.** 23.56 codes per minute of audio: 377 bytes per minute as raw 128-bit
-codes, 1519 as JSON (0.1: 188 and 764). One process makes creator codes at 0.079 s
-per minute of audio and verifier codes at 0.146 s per 30 s clip, decode and fpcalc
-included. Matching against the 42 originals takes a median 96.0 ms per query at
-step 0.124 s, 21.3 ms at 0.5 s and 348.8 ms with 4 speed passes (each pass is also
-another fpcalc run). These times are about three times those of the run on 30
+codes, 1519 as JSON (0.1: 188 and 764). One process makes creator codes at 0.095 s
+per minute of audio and verifier codes at 0.216 s per 30 s clip, decode and fpcalc
+included. Matching against the 42 originals takes a median 149.5 ms per query at
+step 0.124 s, 45.2 ms at 0.5 s and 386.8 ms with 4 speed passes (each pass is also
+another fpcalc run). These times are three to seven times those of the run on 30
 originals at v0.1.0 (30.9, 6.9 and 122.1 ms), more than the larger index explains.
 The cause was not checked, and the computer may have been busy, so treat them as
 rough.
@@ -222,34 +221,34 @@ Numbers: [`tests/corpus/report-stems/summary.md`](tests/corpus/report-stems/summ
 
 | stem | level | A: found | B: found | C: found |
 | --- | --- | --- | --- | --- |
-| drums | alone | 12% (5/40) | not run | not run |
-| drums | mix 0 dB | 2.5% (1/40) | 28% (11/40) | 0% (0/40) |
+| drums | alone | 10% (4/40) | not run | not run |
+| drums | mix 0 dB | 0% (0/40) | 25% (10/40) | 0% (0/40) |
 | drums | mix −6 dB | 0% (0/40) | 12% (5/40) | 0% (0/40) |
-| bass | alone | 5.0% (2/40) | not run | not run |
-| bass | mix 0 dB | 0% (0/40) | 40% (16/40) | 40% (16/40) |
-| bass | mix −6 dB | 0% (0/40) | 25% (10/40) | 25% (10/40) |
+| bass | alone | 2.5% (1/40) | not run | not run |
+| bass | mix 0 dB | 0% (0/40) | 28% (11/40) | 28% (11/40) |
+| bass | mix −6 dB | 0% (0/40) | 20% (8/40) | 20% (8/40) |
 | keys | alone | 0% (0/40) | not run | not run |
-| keys | mix 0 dB | 0% (0/40) | 18% (7/40) | 18% (7/40) |
-| keys | mix −6 dB | 0% (0/40) | 10% (4/40) | 10% (4/40) |
+| keys | mix 0 dB | 0% (0/40) | 12% (5/40) | 12% (5/40) |
+| keys | mix −6 dB | 0% (0/40) | 7.5% (3/40) | 7.5% (3/40) |
 
 | false matches (a hit on another song) | A | B | C |
 | --- | --- | --- | --- |
-| stem queries | 5.3% (19/360) | 38% (90/240) | 6.7% (16/240) |
-| unrelated tracks alone | 3.3% (2/60) | 33% (20/60) | 6.7% (4/60) |
+| stem queries | 3.6% (13/360) | 30% (71/240) | 4.2% (10/240) |
+| unrelated tracks alone | 3.3% (2/60) | 28% (17/60) | 3.3% (2/60) |
 
 In short:
 - A stem does not match its own full mix. That holds even when the stem is played
-  alone (12% for drums, 0–5% for the others).
-- Separating both sides helps. B finds 28% of stems mixed at 0 dB and 16% at −6 dB.
+  alone (10% for drums, 0–2.5% for the others).
+- Separating both sides helps. B finds 22% of stems mixed at 0 dB and 13% at −6 dB.
 - B's drum stems make it unusable as it stands. B's false hits by demucs stem:
-  drums 487, bass 5, other 5, vocals 10. Unrelated tracks hit the drums as well, so electronic
+  drums 394, bass 1, other 4, vocals 7. Unrelated tracks hit the drums as well, so electronic
   drums look alike across songs, not only within this producer's work.
-- C drops the drums index. False matches fall to 6.7%, and bass and keys are found
+- C drops the drums index. False matches fall to 4.2%, and bass and keys are found
   as often as in B. Drums are then never found.
 
 **Cost.** Four stems store 76.67 codes per minute of song, against 23.39 for the
-mix. Matching takes a median 135.8 ms per query for B's four parts,
-against 10.4 ms for A. Demucs separated 22.98 s per minute of audio in one process
+mix. Matching takes a median 323.6 ms per query for B's four parts,
+against 28.0 ms for A. Demucs separated 22.98 s per minute of audio in one process
 of 10 CPU threads. That figure covers the second part of the run, which was mostly
 30 s clips.
 
@@ -276,14 +275,14 @@ was throttling.
   netlabel music in the tuning split. Repetitive electronic music shares long
   stretches of near-identical codes.
 - Excerpts of 10 s or less are not found. A 10 s clip holds at most three whole 5 s
-  windows and M is 6, although its codes are close (5 bits). 5 s clips hold none.
-- Re-edits of 20 s parts are found 90% of the time; each part holds barely M
+  windows and M is 7, although its codes are close (5 bits). 5 s clips hold none.
+- Re-edits of 20 s parts are found 89% of the time; each part holds barely M
   windows.
 - Speed changes of 5% that move the pitch are found only with speed passes, which
   cost about 5× the verifier time and add false matches.
 - A recording mixed under speech or music, even 6 dB down, is not found: the
   foreground decides the codes (46–57 bits apart).
-- Phone-band audio is found about three times in four (77%).
+- Phone-band audio is found about three times in four (75%).
 - Storage is twice that of 0.1, because windows are half as long.
 - The test corpus has only 42 originals.
 - Stems (Phase 4) are a research test, not a feature:

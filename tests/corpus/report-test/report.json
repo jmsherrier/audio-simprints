@@ -13,7 +13,7 @@
  },
  "match": {
   "tolerance": 32,
-  "min_windows": 6,
+  "min_windows": 7,
   "min_density": 0.75,
   "max_speed": 0.05,
   "segments": 1,
@@ -44,7 +44,7 @@
     "window": 5.0,
     "hop": 2.5,
     "tolerance": 32,
-    "min_windows": 6,
+    "min_windows": 7,
     "min_density": 0.75,
     "max_speed": 0.05,
     "segments": 1,
@@ -561,14 +561,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "moonlight-1",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.02,
-     "slope_error": -0.0087,
-     "coverage": 0.788,
-     "windows": 6,
-     "density": 0.75,
+     "hits": 0,
+     "found": false,
      "bits": 32.0
     },
     {
@@ -1606,16 +1600,8 @@
      "role": "lookalike",
      "manipulation": "excerpt30",
      "set": "entertainer",
-     "hits": 1,
-     "found": false,
-     "lookalike": [
-      [
-       "the-entertainer-scott-joplin",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "the-entertainer-by-scott-joplin-1902-ragtime-piano__whole",
@@ -2305,14 +2291,8 @@
      "role": "original",
      "manipulation": "under-music-6",
      "set": "maple-leaf-rag",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.05,
-     "slope_error": -0.006,
-     "coverage": 0.583,
-     "windows": 6,
-     "density": 1.0,
+     "hits": 0,
+     "found": false,
      "bits": 24.0
     },
     {
@@ -2943,14 +2923,8 @@
      "role": "original",
      "manipulation": "speed+2",
      "set": "fur-elise",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.04,
-     "slope_error": 0.0012,
-     "coverage": 0.734,
-     "windows": 6,
-     "density": 0.75,
+     "hits": 0,
+     "found": false,
      "bits": 32.0
     },
     {
@@ -3700,14 +3674,8 @@
      "role": "original",
      "manipulation": "speed-2",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.21,
-     "slope_error": 0.0066,
-     "coverage": 0.684,
-     "windows": 6,
-     "density": 0.857,
+     "hits": 0,
+     "found": false,
      "bits": 32.0
     },
     {
@@ -8038,14 +8006,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.21,
-     "slope_error": 0.0151,
-     "coverage": 0.605,
-     "windows": 6,
-     "density": 1.0,
+     "hits": 0,
+     "found": false,
      "bits": 35.5
     },
     {
@@ -14313,14 +14275,8 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "call-of-the-wild-ch1",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.0,
-     "slope_error": -0.0001,
-     "coverage": 0.875,
-     "windows": 6,
-     "density": 1.0,
+     "hits": 0,
+     "found": false,
      "bits": 4.0
     },
     {
@@ -16236,14 +16192,8 @@
      "role": "original",
      "manipulation": "phone",
      "set": "speech",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.25,
-     "slope_error": -0.0287,
-     "coverage": 0.583,
-     "windows": 6,
-     "density": 1.0,
+     "hits": 0,
+     "found": false,
      "bits": 31.0
     },
     {
@@ -23340,7 +23290,7 @@
      "role": "original",
      "manipulation": "mono",
      "set": "netlabels",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "contained_in",
      "offset_error": 0.04,
@@ -23348,14 +23298,6 @@
      "coverage": 0.831,
      "windows": 9,
      "density": 1.0,
-     "false": [
-      [
-       "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ],
      "bits": 6.0
     },
     {
@@ -24848,14 +24790,8 @@
      "role": "original",
      "manipulation": "phone",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.27,
-     "slope_error": -0.0303,
-     "coverage": 0.666,
-     "windows": 6,
-     "density": 0.857,
+     "hits": 0,
+     "found": false,
      "bits": 32.0
     },
     {
@@ -25669,14 +25605,8 @@
      "role": "original",
      "manipulation": "speed-2",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.21,
-     "slope_error": 0.0184,
-     "coverage": 0.768,
-     "windows": 6,
-     "density": 0.75,
+     "hits": 0,
+     "found": false,
      "bits": 30.0
     },
     {
@@ -27032,14 +26962,8 @@
      "role": "original",
      "manipulation": "speed-2",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.15,
-     "slope_error": -0.0074,
-     "coverage": 0.764,
-     "windows": 6,
-     "density": 0.75,
+     "hits": 0,
+     "found": false,
      "bits": 33.0
     },
     {
@@ -27799,14 +27723,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.27,
-     "slope_error": -0.0018,
-     "coverage": 0.614,
-     "windows": 6,
-     "density": 1.0,
+     "hits": 0,
+     "found": false,
      "bits": 32.0
     },
     {
@@ -27961,16 +27879,8 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "netlabels",
-     "hits": 1,
+     "hits": 0,
      "found": false,
-     "false": [
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ],
      "bits": 7.0
     },
     {
@@ -28126,7 +28036,7 @@
      "role": "unrelated",
      "manipulation": "excerpt30",
      "set": "netlabels",
-     "hits": 2,
+     "hits": 1,
      "found": false,
      "false": [
       [
@@ -28134,12 +28044,6 @@
        9,
        "overlapping",
        1.0
-      ],
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       0.857
       ]
      ]
     },
@@ -28164,16 +28068,8 @@
      "role": "unrelated",
      "manipulation": "whole",
      "set": "netlabels",
-     "hits": 1,
-     "found": false,
-     "false": [
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       0.857
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "chunga-tribe-02-special-agents__excerpt30__0",
@@ -28788,16 +28684,8 @@
      "role": "unrelated",
      "manipulation": "whole",
      "set": "netlabels",
-     "hits": 1,
-     "found": false,
-     "false": [
-      [
-       "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s",
-       6,
-       "overlapping",
-       0.857
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "nasa-s2g-2017-01-06__excerpt5__0",
@@ -33361,8 +33249,8 @@
     }
    ],
    "match_ms": {
-    "median_per_query": 96.0,
-    "per_minute_of_clip": 690.3
+    "median_per_query": 149.5,
+    "per_minute_of_clip": 316.6
    },
    "false": {
     "unrelated": {
@@ -33371,7 +33259,7 @@
       200
      ],
      "pairs": [
-      4,
+      2,
       4200
      ]
     },
@@ -33387,7 +33275,7 @@
     },
     "lookalike": {
      "queries": [
-      3,
+      2,
       40
      ],
      "pairs": [
@@ -33405,7 +33293,7 @@
       18
      ]
     },
-    "false_matches": 11,
+    "false_matches": 6,
     "branding": 0
    }
   },
@@ -33414,7 +33302,7 @@
     "window": 5.0,
     "hop": 2.5,
     "tolerance": 32,
-    "min_windows": 6,
+    "min_windows": 7,
     "min_density": 0.75,
     "max_speed": 0.05,
     "segments": 1,
@@ -33894,14 +33782,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "moonlight-1",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.65,
-     "slope_error": 0.0351,
-     "coverage": 0.788,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "ludwig-van-beethoven-sonata-no-14-in-c-sharp-minor-moonlight__tempo+5__0",
@@ -35504,14 +35386,8 @@
      "role": "original",
      "manipulation": "under-music-6",
      "set": "maple-leaf-rag",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.01,
-     "slope_error": 0.0144,
-     "coverage": 0.583,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "scott-joplin-maple-leaf-rag__under-music-12__0",
@@ -36090,14 +35966,8 @@
      "role": "original",
      "manipulation": "speed+2",
      "set": "fur-elise",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.12,
-     "slope_error": -0.0115,
-     "coverage": 0.734,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "furelise__speed+2__1",
@@ -36816,14 +36686,8 @@
      "role": "original",
      "manipulation": "speed+5",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.56,
-     "slope_error": -0.0339,
-     "coverage": 0.556,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "robert-schumann-scenes-from-childhood-op-15-vii-dreaming__speed+5__1",
@@ -37470,14 +37334,8 @@
      "role": "original",
      "manipulation": "speed-2",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.25,
-     "slope_error": 0.0317,
-     "coverage": 0.68,
-     "windows": 6,
-     "density": 0.857
+     "hits": 0,
+     "found": false
     },
     {
      "id": "prelude-op-28-no-6__speed+5__0",
@@ -37500,14 +37358,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.09,
-     "slope_error": -0.0093,
-     "coverage": 0.792,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "prelude-op-28-no-6__speed-5__1",
@@ -38954,14 +38806,8 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.05,
-     "slope_error": 0.0012,
-     "coverage": 0.758,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "johann-sebastian-bach-aria-variata-bwv-989-part-1-theme-and-__reedit__1",
@@ -39434,14 +39280,8 @@
      "role": "original",
      "manipulation": "speed+2",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.4,
-     "slope_error": -0.0154,
-     "coverage": 0.734,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "chopin-polonaise-op-40-no-1__speed-2__0",
@@ -45880,14 +45720,8 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "christmas-carol-1",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.17,
-     "slope_error": 0.0026,
-     "coverage": 0.853,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "christmascarol-librivox__video__0",
@@ -54528,14 +54362,8 @@
      "role": "original",
      "manipulation": "speed+2",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.01,
-     "slope_error": -0.0104,
-     "coverage": 0.572,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "dubmastor-adonai-01-dubmastor-jammymastor__speed-2__0",
@@ -55360,14 +55188,8 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.59,
-     "slope_error": 0.0135,
-     "coverage": 0.781,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "macho-alfa-el-pais-de-los-monos__reedit__1",
@@ -56408,14 +56230,8 @@
      "role": "original",
      "manipulation": "phone",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.28,
-     "slope_error": 0.0138,
-     "coverage": 0.666,
-     "windows": 6,
-     "density": 0.857
+     "hits": 0,
+     "found": false
     },
     {
      "id": "monoculture-01-monoculture-i-am-the-real__noise-snr20__0",
@@ -57146,14 +56962,8 @@
      "role": "original",
      "manipulation": "speed-2",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.07,
-     "slope_error": -0.0022,
-     "coverage": 0.768,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "diana-fire-02-diana-fire-chotto-matte__speed+5__0",
@@ -58584,14 +58394,8 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.22,
-     "slope_error": 0.004,
-     "coverage": 0.775,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "cvijaxo-01-shine__video__0",
@@ -58714,22 +58518,14 @@
      "role": "original",
      "manipulation": "excerpt60",
      "set": "netlabels",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "contained_in",
      "offset_error": 0.03,
      "slope_error": 0.0015,
      "coverage": 0.948,
      "windows": 22,
-     "density": 1.0,
-     "false": [
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       0.857
-      ]
-     ]
+     "density": 1.0
     },
     {
      "id": "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s__mp3-128__0",
@@ -59112,7 +58908,7 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "netlabels",
-     "hits": 1,
+     "hits": 0,
      "found": false
     },
     {
@@ -59438,16 +59234,8 @@
      "role": "unrelated",
      "manipulation": "whole",
      "set": "netlabels",
-     "hits": 1,
-     "found": false,
-     "false": [
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       0.857
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "chunga-tribe-02-special-agents__excerpt30__0",
@@ -59574,16 +59362,8 @@
      "role": "unrelated",
      "manipulation": "whole",
      "set": "netlabels",
-     "hits": 1,
-     "found": false,
-     "false": [
-      [
-       "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s",
-       6,
-       "overlapping",
-       0.75
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "ivan-der-dreckige-02-ivan-der-dreckige-death-in-the-cucumber__excerpt30__0",
@@ -63510,14 +63290,8 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "nasa-moment",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.08,
-     "slope_error": 0.0126,
-     "coverage": 0.875,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "nasa-moment-kate-rubins__reedit__1",
@@ -63976,14 +63750,8 @@
      "role": "original",
      "manipulation": "speed+2",
      "set": "nasa-moment",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.01,
-     "slope_error": -0.0127,
-     "coverage": 0.734,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "nasa-moment-tim-peake__speed+2__1",
@@ -64317,8 +64085,8 @@
     }
    ],
    "match_ms": {
-    "median_per_query": 21.3,
-    "per_minute_of_clip": 42.1
+    "median_per_query": 45.2,
+    "per_minute_of_clip": 86.1
    },
    "false": {
     "unrelated": {
@@ -64327,7 +64095,7 @@
       200
      ],
      "pairs": [
-      4,
+      2,
       4200
      ]
     },
@@ -64361,7 +64129,7 @@
       18
      ]
     },
-    "false_matches": 8,
+    "false_matches": 5,
     "branding": 0
    }
   },
@@ -64370,7 +64138,7 @@
     "window": 5.0,
     "hop": 2.5,
     "tolerance": 32,
-    "min_windows": 6,
+    "min_windows": 7,
     "min_density": 0.75,
     "max_speed": 0.05,
     "segments": 1,
@@ -64850,14 +64618,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "moonlight-1",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.02,
-     "slope_error": -0.0087,
-     "coverage": 0.788,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "ludwig-van-beethoven-sonata-no-14-in-c-sharp-minor-moonlight__tempo+5__0",
@@ -65824,16 +65586,8 @@
      "role": "lookalike",
      "manipulation": "excerpt30",
      "set": "entertainer",
-     "hits": 1,
-     "found": false,
-     "lookalike": [
-      [
-       "the-entertainer-scott-joplin",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "the-entertainer-by-scott-joplin-1902-ragtime-piano__whole",
@@ -66476,14 +66230,8 @@
      "role": "original",
      "manipulation": "under-music-6",
      "set": "maple-leaf-rag",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.05,
-     "slope_error": -0.006,
-     "coverage": 0.583,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "scott-joplin-maple-leaf-rag__under-music-12__0",
@@ -67076,14 +66824,8 @@
      "role": "original",
      "manipulation": "speed+2",
      "set": "fur-elise",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.04,
-     "slope_error": 0.0012,
-     "coverage": 0.734,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "furelise__speed-2__0",
@@ -67778,14 +67520,8 @@
      "role": "original",
      "manipulation": "speed-2",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.21,
-     "slope_error": 0.0066,
-     "coverage": 0.684,
-     "windows": 6,
-     "density": 0.857
+     "hits": 0,
+     "found": false
     },
     {
      "id": "robert-schumann-scenes-from-childhood-op-15-vii-dreaming__speed-2__1",
@@ -71788,14 +71524,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.21,
-     "slope_error": 0.0151,
-     "coverage": 0.605,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "mazurka-op-59-no-3-in-f-sharp-minor__speed-5__1",
@@ -74876,14 +74606,8 @@
      "role": "original",
      "manipulation": "mono",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.03,
-     "slope_error": -0.0032,
-     "coverage": 0.748,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "bach-siloti-prelude-in-b-minor-j-s-bach-arranged-siloti-arra__mono__1",
@@ -77670,14 +77394,8 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "call-of-the-wild-ch1",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.0,
-     "slope_error": -0.0001,
-     "coverage": 0.875,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "call-of-the-wild__video__0",
@@ -78910,14 +78628,8 @@
      "role": "original",
      "manipulation": "speed-2",
      "set": "speech",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.08,
-     "slope_error": 0.0024,
-     "coverage": 0.848,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "beyond-good-and-evil-librivox__speed+5__0",
@@ -79458,14 +79170,8 @@
      "role": "original",
      "manipulation": "phone",
      "set": "speech",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.25,
-     "slope_error": -0.0287,
-     "coverage": 0.583,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "moby-dick-librivox__phone__1",
@@ -86082,22 +85788,14 @@
      "role": "original",
      "manipulation": "mono",
      "set": "netlabels",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "contained_in",
      "offset_error": 0.04,
      "slope_error": 0.0,
      "coverage": 0.831,
      "windows": 9,
-     "density": 1.0,
-     "false": [
-      [
-       "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "density": 1.0
     },
     {
      "id": "macho-alfa-el-pais-de-los-monos__mono__1",
@@ -87476,14 +87174,8 @@
      "role": "original",
      "manipulation": "phone",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.27,
-     "slope_error": -0.0303,
-     "coverage": 0.666,
-     "windows": 6,
-     "density": 0.857
+     "hits": 0,
+     "found": false
     },
     {
      "id": "monoculture-01-monoculture-i-am-the-real__phone__1",
@@ -88234,14 +87926,8 @@
      "role": "original",
      "manipulation": "speed-2",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.21,
-     "slope_error": 0.0184,
-     "coverage": 0.768,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "diana-fire-02-diana-fire-chotto-matte__speed+5__0",
@@ -89490,14 +89176,8 @@
      "role": "original",
      "manipulation": "speed-2",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.15,
-     "slope_error": -0.0074,
-     "coverage": 0.764,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "cvijaxo-01-shine__speed-2__1",
@@ -90198,14 +89878,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.27,
-     "slope_error": -0.0018,
-     "coverage": 0.614,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s__tempo+5__0",
@@ -90346,16 +90020,8 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "netlabels",
-     "hits": 1,
-     "found": false,
-     "false": [
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s__video__0",
@@ -90508,7 +90174,7 @@
      "role": "unrelated",
      "manipulation": "excerpt30",
      "set": "netlabels",
-     "hits": 2,
+     "hits": 1,
      "found": false,
      "false": [
       [
@@ -90516,12 +90182,6 @@
        9,
        "overlapping",
        1.0
-      ],
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       0.857
       ]
      ]
     },
@@ -90546,16 +90206,8 @@
      "role": "unrelated",
      "manipulation": "whole",
      "set": "netlabels",
-     "hits": 1,
-     "found": false,
-     "false": [
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       0.857
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "chunga-tribe-02-special-agents__excerpt30__0",
@@ -91170,16 +90822,8 @@
      "role": "unrelated",
      "manipulation": "whole",
      "set": "netlabels",
-     "hits": 1,
-     "found": false,
-     "false": [
-      [
-       "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s",
-       6,
-       "overlapping",
-       0.857
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "nasa-s2g-2017-01-06__excerpt5__0",
@@ -91804,14 +91448,8 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "nasa-space-to-ground",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.15,
-     "slope_error": -0.0051,
-     "coverage": 0.929,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "nasa-s2g-2017-01-06__video__0",
@@ -92702,14 +92340,8 @@
      "role": "original",
      "manipulation": "mp3-128",
      "set": "jpl-whats-up",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.09,
-     "slope_error": 0.0098,
-     "coverage": 0.835,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "jpl-whats-up-2025-09__mp3-64__0",
@@ -92730,14 +92362,8 @@
      "role": "original",
      "manipulation": "mp3-64",
      "set": "jpl-whats-up",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.08,
-     "slope_error": -0.0075,
-     "coverage": 0.835,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "jpl-whats-up-2025-09__aac-128__0",
@@ -92800,14 +92426,8 @@
      "role": "original",
      "manipulation": "resample-22k",
      "set": "jpl-whats-up",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.01,
-     "slope_error": 0.0003,
-     "coverage": 0.753,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "jpl-whats-up-2025-09__resample-22k__1",
@@ -92828,14 +92448,8 @@
      "role": "original",
      "manipulation": "mono",
      "set": "jpl-whats-up",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.03,
-     "slope_error": 0.0,
-     "coverage": 0.835,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "jpl-whats-up-2025-09__mono__1",
@@ -92856,14 +92470,8 @@
      "role": "original",
      "manipulation": "volume+6",
      "set": "jpl-whats-up",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.07,
-     "slope_error": -0.0007,
-     "coverage": 0.835,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "jpl-whats-up-2025-09__volume+6__1",
@@ -92912,14 +92520,8 @@
      "role": "original",
      "manipulation": "phone",
      "set": "jpl-whats-up",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.17,
-     "slope_error": 0.0098,
-     "coverage": 0.753,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "jpl-whats-up-2025-09__phone__1",
@@ -92940,14 +92542,8 @@
      "role": "original",
      "manipulation": "noise-snr20",
      "set": "jpl-whats-up",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.02,
-     "slope_error": 0.0,
-     "coverage": 0.835,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "jpl-whats-up-2025-09__noise-snr20__1",
@@ -93112,14 +92708,8 @@
      "role": "original",
      "manipulation": "tempo-5",
      "set": "jpl-whats-up",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.05,
-     "slope_error": -0.0039,
-     "coverage": 0.879,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "jpl-whats-up-2025-09__tempo-5__1",
@@ -93474,14 +93064,8 @@
      "role": "original",
      "manipulation": "resample-22k",
      "set": "jpl-whats-up",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.0,
-     "slope_error": 0.0,
-     "coverage": 0.666,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "jpl-whats-up-2026-10__resample-22k__1",
@@ -93530,14 +93114,8 @@
      "role": "original",
      "manipulation": "volume+6",
      "set": "jpl-whats-up",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.07,
-     "slope_error": 0.0015,
-     "coverage": 0.835,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "jpl-whats-up-2026-10__volume+6__1",
@@ -93614,14 +93192,8 @@
      "role": "original",
      "manipulation": "noise-snr20",
      "set": "jpl-whats-up",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.0,
-     "slope_error": 0.0,
-     "coverage": 0.835,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "jpl-whats-up-2026-10__noise-snr20__1",
@@ -95419,8 +94991,8 @@
     }
    ],
    "match_ms": {
-    "median_per_query": 68.1,
-    "per_minute_of_clip": 147.5
+    "median_per_query": 150.7,
+    "per_minute_of_clip": 320.9
    },
    "false": {
     "unrelated": {
@@ -95429,7 +95001,7 @@
       200
      ],
      "pairs": [
-      4,
+      2,
       4200
      ]
     },
@@ -95445,7 +95017,7 @@
     },
     "lookalike": {
      "queries": [
-      3,
+      2,
       40
      ],
      "pairs": [
@@ -95463,7 +95035,7 @@
       18
      ]
     },
-    "false_matches": 11,
+    "false_matches": 6,
     "branding": 0
    }
   },
@@ -95472,7 +95044,7 @@
     "window": 5.0,
     "hop": 2.5,
     "tolerance": 32,
-    "min_windows": 6,
+    "min_windows": 7,
     "min_density": 0.75,
     "max_speed": 0.05,
     "segments": 1,
@@ -96515,22 +96087,14 @@
      "role": "original",
      "manipulation": "mono",
      "set": "entertainer",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "contained_in",
      "offset_error": 0.01,
      "slope_error": 0.0,
      "coverage": 0.835,
      "windows": 9,
-     "density": 1.0,
-     "false": [
-      [
-       "tchaikovsky-symphony-no-3-in-d-major-iv-scherzo-allegro-vivo",
-       6,
-       "overlapping",
-       0.75
-      ]
-     ]
+     "density": 1.0
     },
     {
      "id": "the-entertainer-scott-joplin__volume+6__0",
@@ -96775,22 +96339,14 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "entertainer",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "contained_in",
      "offset_error": 0.08,
      "slope_error": -0.0013,
      "coverage": 0.877,
      "windows": 7,
-     "density": 0.778,
-     "false": [
-      [
-       "robert-schumann-scenes-from-childhood-op-15-vii-dreaming",
-       6,
-       "overlapping",
-       0.857
-      ]
-     ]
+     "density": 0.778
     },
     {
      "id": "the-entertainer-scott-joplin__tempo+5__0",
@@ -97019,16 +96575,8 @@
      "role": "lookalike",
      "manipulation": "excerpt30",
      "set": "entertainer",
-     "hits": 1,
-     "found": false,
-     "lookalike": [
-      [
-       "the-entertainer-scott-joplin",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "the-entertainer-by-scott-joplin-1902-ragtime-piano__whole",
@@ -97591,14 +97139,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "maple-leaf-rag",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.08,
-     "slope_error": 0.0039,
-     "coverage": 0.792,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "scott-joplin-maple-leaf-rag__tempo+5__0",
@@ -97701,14 +97243,8 @@
      "role": "original",
      "manipulation": "under-music-6",
      "set": "maple-leaf-rag",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.05,
-     "slope_error": -0.006,
-     "coverage": 0.583,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "scott-joplin-maple-leaf-rag__under-music-12__0",
@@ -99419,22 +98955,14 @@
      "role": "original",
      "manipulation": "mp3-64",
      "set": "music",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "contained_in",
      "offset_error": 0.03,
      "slope_error": -0.0003,
      "coverage": 0.905,
      "windows": 10,
-     "density": 1.0,
-     "false": [
-      [
-       "frederic-chopin-piano-sonata-no-2-in-b-flat-minor-op35-iii-m",
-       6,
-       "overlapping",
-       0.75
-      ]
-     ]
+     "density": 1.0
     },
     {
      "id": "prelude-op-28-no-6__aac-128__0",
@@ -99533,22 +99061,14 @@
      "role": "original",
      "manipulation": "mono",
      "set": "music",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "contained_in",
      "offset_error": 0.1,
      "slope_error": 0.0081,
      "coverage": 0.912,
      "windows": 10,
-     "density": 1.0,
-     "false": [
-      [
-       "frederic-chopin-piano-sonata-no-2-in-b-flat-minor-op35-iii-m",
-       6,
-       "contained_in",
-       0.75
-      ]
-     ]
+     "density": 1.0
     },
     {
      "id": "prelude-op-28-no-6__mono__1",
@@ -99681,22 +99201,14 @@
      "role": "original",
      "manipulation": "noise-snr10",
      "set": "music",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "contained_in",
      "offset_error": 0.02,
      "slope_error": -0.0033,
      "coverage": 0.835,
      "windows": 9,
-     "density": 1.0,
-     "false": [
-      [
-       "frederic-chopin-piano-sonata-no-2-in-b-flat-minor-op35-iii-m",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "density": 1.0
     },
     {
      "id": "prelude-op-28-no-6__noise-snr10__1",
@@ -99931,22 +99443,14 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "music",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "overlapping",
      "offset_error": 0.18,
      "slope_error": -0.0138,
      "coverage": 0.996,
      "windows": 7,
-     "density": 1.0,
-     "false": [
-      [
-       "frederic-chopin-piano-sonata-no-2-in-b-flat-minor-op35-iii-m",
-       6,
-       "overlapping",
-       0.75
-      ]
-     ]
+     "density": 1.0
     },
     {
      "id": "prelude-op-28-no-6__reedit__1",
@@ -101169,14 +100673,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.11,
-     "slope_error": 0.0106,
-     "coverage": 0.793,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "johann-sebastian-bach-aria-variata-bwv-989-part-1-theme-and-__speed-5__1",
@@ -103241,14 +102739,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.16,
-     "slope_error": 0.0017,
-     "coverage": 0.792,
-     "windows": 6,
-     "density": 0.75
+     "hits": 0,
+     "found": false
     },
     {
      "id": "mazurka-op-59-no-3-in-f-sharp-minor__tempo+5__0",
@@ -106819,22 +106311,14 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "music",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "overlapping",
      "offset_error": 0.04,
      "slope_error": 0.0017,
      "coverage": 0.964,
      "windows": 8,
-     "density": 1.0,
-     "false": [
-      [
-       "tchaikovsky-symphony-no-3-in-d-major-iv-scherzo-allegro-vivo",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "density": 1.0
     },
     {
      "id": "bach-siloti-prelude-in-b-minor-j-s-bach-arranged-siloti-arra__video__0",
@@ -107299,16 +106783,8 @@
      "role": "unrelated",
      "manipulation": "excerpt30",
      "set": "music",
-     "hits": 1,
-     "found": false,
-     "false": [
-      [
-       "frederic-chopin-piano-sonata-no-2-in-b-flat-minor-op35-iii-m",
-       6,
-       "overlapping",
-       0.75
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "bach-j-s-goldberg-variations-bwv988-24-variation-23-shelley-__whole",
@@ -109303,14 +108779,8 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "call-of-the-wild-ch1",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.0,
-     "slope_error": -0.0001,
-     "coverage": 0.875,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "call-of-the-wild__video__0",
@@ -111139,14 +110609,8 @@
      "role": "original",
      "manipulation": "phone",
      "set": "speech",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.25,
-     "slope_error": -0.0287,
-     "coverage": 0.583,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "moby-dick-librivox__phone__1",
@@ -117997,22 +117461,14 @@
      "role": "original",
      "manipulation": "mono",
      "set": "netlabels",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "contained_in",
      "offset_error": 0.04,
      "slope_error": 0.0,
      "coverage": 0.831,
      "windows": 9,
-     "density": 1.0,
-     "false": [
-      [
-       "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "density": 1.0
     },
     {
      "id": "macho-alfa-el-pais-de-los-monos__mono__1",
@@ -118385,16 +117841,8 @@
      "role": "original",
      "manipulation": "under-music-12",
      "set": "netlabels",
-     "hits": 1,
-     "found": false,
-     "false": [
-      [
-       "frederic-chopin-piano-sonata-no-2-in-b-flat-minor-op35-iii-m",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "macho-alfa-el-pais-de-los-monos__reedit__0",
@@ -119471,14 +118919,8 @@
      "role": "original",
      "manipulation": "phone",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.27,
-     "slope_error": -0.0303,
-     "coverage": 0.666,
-     "windows": 6,
-     "density": 0.857
+     "hits": 0,
+     "found": false
     },
     {
      "id": "monoculture-01-monoculture-i-am-the-real__phone__1",
@@ -119633,14 +119075,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.29,
-     "slope_error": 0.0266,
-     "coverage": 0.614,
-     "windows": 6,
-     "density": 1.0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "monoculture-01-monoculture-i-am-the-real__speed-5__1",
@@ -121929,22 +121365,14 @@
      "role": "original",
      "manipulation": "excerpt60",
      "set": "netlabels",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "contained_in",
      "offset_error": 0.0,
      "slope_error": 0.0,
      "coverage": 0.917,
      "windows": 21,
-     "density": 1.0,
-     "false": [
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "density": 1.0
     },
     {
      "id": "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s__mp3-128__0",
@@ -122487,22 +121915,14 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "netlabels",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "overlapping",
      "offset_error": 0.57,
      "slope_error": -0.0124,
      "coverage": 0.876,
      "windows": 7,
-     "density": 1.0,
-     "false": [
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "density": 1.0
     },
     {
      "id": "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s__video__0",
@@ -122655,7 +122075,7 @@
      "role": "unrelated",
      "manipulation": "excerpt30",
      "set": "netlabels",
-     "hits": 2,
+     "hits": 1,
      "found": false,
      "false": [
       [
@@ -122663,12 +122083,6 @@
        9,
        "overlapping",
        1.0
-      ],
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       0.857
       ]
      ]
     },
@@ -122693,16 +122107,8 @@
      "role": "unrelated",
      "manipulation": "whole",
      "set": "netlabels",
-     "hits": 1,
-     "found": false,
-     "false": [
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       0.857
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "chunga-tribe-02-special-agents__excerpt30__0",
@@ -122773,7 +122179,7 @@
      "role": "unrelated",
      "manipulation": "whole",
      "set": "netlabels",
-     "hits": 2,
+     "hits": 1,
      "found": false,
      "false": [
       [
@@ -122781,12 +122187,6 @@
        7,
        "overlapping",
        0.778
-      ],
-      [
-       "tchaikovsky-symphony-no-3-in-d-major-iv-scherzo-allegro-vivo",
-       6,
-       "overlapping",
-       0.857
       ]
      ]
     },
@@ -127750,17 +127150,17 @@
     }
    ],
    "match_ms": {
-    "median_per_query": 348.8,
-    "per_minute_of_clip": 872.3
+    "median_per_query": 386.8,
+    "per_minute_of_clip": 975.4
    },
    "false": {
     "unrelated": {
      "queries": [
-      5,
+      4,
       200
      ],
      "pairs": [
-      7,
+      5,
       4200
      ]
     },
@@ -127776,7 +127176,7 @@
     },
     "lookalike": {
      "queries": [
-      3,
+      2,
       40
      ],
      "pairs": [
@@ -127794,7 +127194,7 @@
       18
      ]
     },
-    "false_matches": 27,
+    "false_matches": 12,
     "branding": 0
    }
   },
@@ -127803,7 +127203,7 @@
     "window": 5.0,
     "hop": 2.5,
     "tolerance": 32,
-    "min_windows": 6,
+    "min_windows": 7,
     "min_density": 0.75,
     "max_speed": 0.05,
     "segments": 3,
@@ -128339,16 +127739,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "moonlight-1",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.02,
-     "slope_error": -0.0087,
-     "coverage": 0.788,
-     "windows": 6,
-     "density": 0.75,
-     "segments_found": 1,
-     "segments_false": 0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "ludwig-van-beethoven-sonata-no-14-in-c-sharp-minor-moonlight__tempo+5__0",
@@ -129403,16 +128795,8 @@
      "role": "lookalike",
      "manipulation": "excerpt30",
      "set": "entertainer",
-     "hits": 1,
-     "found": false,
-     "lookalike": [
-      [
-       "the-entertainer-scott-joplin",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "the-entertainer-by-scott-joplin-1902-ragtime-piano__whole",
@@ -130115,16 +129499,8 @@
      "role": "original",
      "manipulation": "under-music-6",
      "set": "maple-leaf-rag",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.05,
-     "slope_error": -0.006,
-     "coverage": 0.583,
-     "windows": 6,
-     "density": 1.0,
-     "segments_found": 1,
-     "segments_false": 0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "scott-joplin-maple-leaf-rag__under-music-12__0",
@@ -130163,7 +129539,7 @@
      "coverage": 0.989,
      "windows": 7,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -130779,16 +130155,8 @@
      "role": "original",
      "manipulation": "speed+2",
      "set": "fur-elise",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.04,
-     "slope_error": 0.0012,
-     "coverage": 0.734,
-     "windows": 6,
-     "density": 0.75,
-     "segments_found": 1,
-     "segments_false": 0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "furelise__speed-2__0",
@@ -131555,16 +130923,8 @@
      "role": "original",
      "manipulation": "speed-2",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.21,
-     "slope_error": 0.0066,
-     "coverage": 0.684,
-     "windows": 6,
-     "density": 0.857,
-     "segments_found": 1,
-     "segments_false": 0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "robert-schumann-scenes-from-childhood-op-15-vii-dreaming__speed-2__1",
@@ -131755,7 +131115,7 @@
      "coverage": 0.875,
      "windows": 7,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -131771,7 +131131,7 @@
      "coverage": 0.985,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -133243,7 +132603,7 @@
      "coverage": 1.0,
      "windows": 9,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -134709,7 +134069,7 @@
      "coverage": 0.967,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -134725,7 +134085,7 @@
      "coverage": 0.919,
      "windows": 7,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -135445,7 +134805,7 @@
      "coverage": 1.0,
      "windows": 9,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -136013,16 +135373,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "music",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.21,
-     "slope_error": 0.0151,
-     "coverage": 0.605,
-     "windows": 6,
-     "density": 1.0,
-     "segments_found": 1,
-     "segments_false": 0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "mazurka-op-59-no-3-in-f-sharp-minor__speed-5__1",
@@ -136173,7 +135525,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -136189,7 +135541,7 @@
      "coverage": 1.0,
      "windows": 10,
      "density": 0.833,
-     "segments_found": 2,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -136893,7 +136245,7 @@
      "coverage": 0.962,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -137645,7 +136997,7 @@
      "coverage": 1.0,
      "windows": 9,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -139133,7 +138485,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -139869,7 +139221,7 @@
      "coverage": 0.991,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -142429,7 +141781,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -142437,16 +141789,8 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "call-of-the-wild-ch1",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.0,
-     "slope_error": -0.0001,
-     "coverage": 0.875,
-     "windows": 6,
-     "density": 1.0,
-     "segments_found": 3,
-     "segments_false": 0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "call-of-the-wild__video__0",
@@ -143253,7 +142597,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -143269,7 +142613,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -144005,7 +143349,7 @@
      "coverage": 1.0,
      "windows": 9,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -144429,16 +143773,8 @@
      "role": "original",
      "manipulation": "phone",
      "set": "speech",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.25,
-     "slope_error": -0.0287,
-     "coverage": 0.583,
-     "windows": 6,
-     "density": 1.0,
-     "segments_found": 1,
-     "segments_false": 0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "moby-dick-librivox__phone__1",
@@ -144749,7 +144085,7 @@
      "coverage": 1.0,
      "windows": 9,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -145501,7 +144837,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -147005,7 +146341,7 @@
      "coverage": 1.0,
      "windows": 9,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -147021,7 +146357,7 @@
      "coverage": 1.0,
      "windows": 9,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -147733,7 +147069,7 @@
      "coverage": 0.981,
      "windows": 7,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -147749,7 +147085,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -148501,7 +147837,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -149925,7 +149261,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -149941,7 +149277,7 @@
      "coverage": 1.0,
      "windows": 9,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -150661,7 +149997,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -151405,7 +150741,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -151717,7 +151053,7 @@
      "role": "original",
      "manipulation": "mono",
      "set": "netlabels",
-     "hits": 2,
+     "hits": 1,
      "found": true,
      "relationship": "contained_in",
      "offset_error": 0.04,
@@ -151726,15 +151062,7 @@
      "windows": 9,
      "density": 1.0,
      "segments_found": 1,
-     "segments_false": 0,
-     "false": [
-      [
-       "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "segments_false": 0
     },
     {
      "id": "macho-alfa-el-pais-de-los-monos__mono__1",
@@ -152117,7 +151445,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -153261,16 +152589,8 @@
      "role": "original",
      "manipulation": "phone",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.27,
-     "slope_error": -0.0303,
-     "coverage": 0.666,
-     "windows": 6,
-     "density": 0.857,
-     "segments_found": 1,
-     "segments_false": 0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "monoculture-01-monoculture-i-am-the-real__phone__1",
@@ -153565,7 +152885,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -154101,16 +153421,8 @@
      "role": "original",
      "manipulation": "speed-2",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.21,
-     "slope_error": 0.0184,
-     "coverage": 0.768,
-     "windows": 6,
-     "density": 0.75,
-     "segments_found": 1,
-     "segments_false": 0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "diana-fire-02-diana-fire-chotto-matte__speed+5__0",
@@ -154965,7 +154277,7 @@
      "coverage": 0.967,
      "windows": 11,
      "density": 1.0,
-     "segments_found": 2,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -155485,16 +154797,8 @@
      "role": "original",
      "manipulation": "speed-2",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "contained_in",
-     "offset_error": 0.15,
-     "slope_error": -0.0074,
-     "coverage": 0.764,
-     "windows": 6,
-     "density": 0.75,
-     "segments_found": 1,
-     "segments_false": 0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "cvijaxo-01-shine__speed-2__1",
@@ -155693,7 +154997,7 @@
      "coverage": 0.933,
      "windows": 7,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -156269,16 +155573,8 @@
      "role": "original",
      "manipulation": "speed-5",
      "set": "netlabels",
-     "hits": 1,
-     "found": true,
-     "relationship": "overlapping",
-     "offset_error": 0.27,
-     "slope_error": -0.0018,
-     "coverage": 0.614,
-     "windows": 6,
-     "density": 1.0,
-     "segments_found": 1,
-     "segments_false": 0
+     "hits": 0,
+     "found": false
     },
     {
      "id": "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s__tempo+5__0",
@@ -156421,7 +155717,7 @@
      "coverage": 1.0,
      "windows": 9,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -156429,16 +155725,8 @@
      "role": "original",
      "manipulation": "reedit",
      "set": "netlabels",
-     "hits": 1,
-     "found": false,
-     "false": [
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       1.0
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s__video__0",
@@ -156597,7 +155885,7 @@
      "role": "unrelated",
      "manipulation": "excerpt30",
      "set": "netlabels",
-     "hits": 2,
+     "hits": 1,
      "found": false,
      "false": [
       [
@@ -156605,12 +155893,6 @@
        9,
        "overlapping",
        1.0
-      ],
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       0.857
       ]
      ]
     },
@@ -156635,16 +155917,8 @@
      "role": "unrelated",
      "manipulation": "whole",
      "set": "netlabels",
-     "hits": 1,
-     "found": false,
-     "false": [
-      [
-       "macho-alfa-el-pais-de-los-monos",
-       6,
-       "overlapping",
-       0.857
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "chunga-tribe-02-special-agents__excerpt30__0",
@@ -157259,16 +156533,8 @@
      "role": "unrelated",
      "manipulation": "whole",
      "set": "netlabels",
-     "hits": 1,
-     "found": false,
-     "false": [
-      [
-       "x-died-enroute-y-records-03-athenian-mercurypunctured-lung-s",
-       6,
-       "overlapping",
-       0.857
-      ]
-     ]
+     "hits": 0,
+     "found": false
     },
     {
      "id": "nasa-s2g-2017-01-06__excerpt5__0",
@@ -157971,7 +157237,7 @@
      "coverage": 0.929,
      "windows": 7,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -158715,7 +157981,7 @@
      "coverage": 1.0,
      "windows": 9,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -159539,7 +158805,7 @@
      "coverage": 1.0,
      "windows": 9,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -160275,7 +159541,7 @@
      "coverage": 1.0,
      "windows": 9,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -160291,7 +159557,7 @@
      "coverage": 1.0,
      "windows": 8,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 2,
      "segments_false": 0
     },
     {
@@ -161083,7 +160349,7 @@
      "coverage": 0.949,
      "windows": 7,
      "density": 1.0,
-     "segments_found": 3,
+     "segments_found": 1,
      "segments_false": 0
     },
     {
@@ -161968,8 +161234,8 @@
     }
    ],
    "match_ms": {
-    "median_per_query": 31.6,
-    "per_minute_of_clip": 87.8
+    "median_per_query": 71.6,
+    "per_minute_of_clip": 156.7
    },
    "false": {
     "unrelated": {
@@ -161978,7 +161244,7 @@
       200
      ],
      "pairs": [
-      4,
+      2,
       4200
      ]
     },
@@ -161994,7 +161260,7 @@
     },
     "lookalike": {
      "queries": [
-      3,
+      2,
       40
      ],
      "pairs": [
@@ -162012,7 +161278,7 @@
       18
      ]
     },
-    "false_matches": 11,
+    "false_matches": 6,
     "branding": 0
    }
   }
@@ -162034,7 +161300,7 @@
  },
  "timing": {
   "recordings": 10,
-  "creator_s_per_minute": 0.079,
-  "verifier_s_per_30s_clip": 0.146
+  "creator_s_per_minute": 0.095,
+  "verifier_s_per_30s_clip": 0.216
  }
 }
